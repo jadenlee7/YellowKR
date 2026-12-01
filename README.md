@@ -1,3 +1,19 @@
+<p align="center">
+  <img src="docs/brand/coineasy-logo-oct.svg" alt="CoinEasy" width="280">
+</p>
+
+# Yellow Korea Bot · 옐로우 코리아 봇
+
+**한국어** · **English**
+
+CoinEasy가 운영하는 옐로우 코리아 텔레그램 봇입니다. 공지방: https://t.me/YellowKorea_ann · 채팅방: https://t.me/YellowKorea_chat
+
+Yellow Korea Telegram bot operated by CoinEasy. Announcements: https://t.me/YellowKorea_ann · Chat: https://t.me/YellowKorea_chat
+
+[웹사이트](https://www.coineasy.xyz/) · [인사이트](https://insights.coineasy.xyz/) · [배우기](https://learn.coineasy.xyz/) · [X](https://x.com/Coiniseasy) · [텔레그램](https://t.me/coiniseasy) · [YouTube](https://www.youtube.com/@CoinEasy)
+
+---
+
 # Yellow Korea Bot
 
 Yellow Network 한국 커뮤니티를 위한 텔레그램 봇입니다.
