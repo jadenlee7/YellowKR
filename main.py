@@ -11,6 +11,10 @@ import sys
 os.environ["PYTHONUNBUFFERED"] = "1"
 
 from src.config import DATA_DIR
+from src.link_spacing import install_ptb
+
+# 2026-12-04: every Bot API text/caption gets 'squid.inc 에서' spacing (a glued Korean particle breaks the auto-link).
+install_ptb()
 from src.bot import create_bot
 
 # Configure logging
